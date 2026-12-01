@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakta Sakura Hotell i Kyoto. Här hittar du adress, kontaktuppgifter och kontaktformulär.">
+    <title>Sakura Hotel | Kontakt</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&amp;display=swap" rel="stylesheet">
+</head>
+
+<body class="kontaktsida">
+
+    <header>
+        <p>SAKURA HOTELL</p>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Öppna menyn"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <a href="index.html">Startsida</a>
+            <a href="boka.html">Boka</a>
+            <a href="kontakta.html">Kontakt</a>
+            <a href="sevardigheter.html">Sevärdigheter</a>
+            <a href="hitta.html">Hitta</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact">
+
+            <h1>
+                Kontakta oss:
+                <span class="material-symbols-rounded" aria-hidden="true">
+                    comment
+                </span>
+            </h1>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h2>
+                        Adress
+                        <span class="material-symbols-rounded" aria-hidden="true">
+                            home
+                        </span>
+                    </h2>
+
+                    <p>34 Nanzenji Fukuchi-cho</p>
+                    <p>Sakyo-ku, Kyoto 606-8435</p>
+                    <p>Japan</p>
+
+                    <a href="hitta.html" class="contact-map-link">
+                        Visa på karta →
+                    </a>
+
+                    <h2>
+                        Telefon
+                        <span class="material-symbols-rounded" aria-hidden="true">
+                            phone
+                        </span>
+                    </h2>
+
+                    <p>+81 75-123-4542 (fiktivt)</p>
+
+                    <h2>
+                        E-post
+                        <span class="material-symbols-rounded" aria-hidden="true">
+                            message
+                        </span>
+                    </h2>
+
+                    <p>Info.sakurahotell@buisness.com (fiktiv)</p>
+
+                    <h2>
+                        Öppettider
+                        <span class="material-symbols-rounded" aria-hidden="true">
+                            alarm
+                        </span>
+                    </h2>
+
+                    <p>07:00–19:00 varje dag</p>
+
+                </div>
+
+                <form class="contact-form">
+
+                    <label for="name">Namn:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">E-post:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Meddelande:</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Skicka meddelande</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="contact-footer">
+
+        <div class="footer-info">
+            <p>SAKURA HOTELL</p>
+            <p>34 Nanzenji Fukuchi-cho, Sakyo-ku, Kyoto 606-8435, Japan</p>
+            <p>Telefon: +81 75-123-4542 (fiktivt)</p>
+            <p>Sakura Hotell är ett fiktivt skolprojekt. Adressen används som referensplats.</p>
+        </div>
+
+        <a href="hitta.html">Hitta oss!</a>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

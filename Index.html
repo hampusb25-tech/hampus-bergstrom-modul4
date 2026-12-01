@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Välkommen till Sakura Hotell i Kyoto. Upptäck våra hotellrum, sevärdigheter och bokningsalternativ.">
+    <title>Sakura Hotel | Startsida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="startsida">
+
+    <header>
+        <p>SAKURA HOTELL</p>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Öppna menyn"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <a href="index.html">Startsida</a>
+            <a href="boka.html">Boka</a>
+            <a href="kontakta.html">Kontakt</a>
+            <a href="sevardigheter.html">Sevärdigheter</a>
+            <a href="hitta.html">Hitta</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Välkommen till Sakura Hotell</h1>
+            <p>Ett traditionellt och modernt hotell i hjärtat av Kyoto</p>
+
+            <div class="hero-buttons">
+                <a href="boka.html">Boka rum idag! →</a>
+                <a href="hitta.html" class="find-desktop">Hitta oss! →</a>
+            </div>
+        </section>
+
+        <section class="rooms">
+
+            <div class="rooms-heading">
+                <h2>Våra rum</h2>
+                <a href="hitta.html" class="find-mobile">Hitta oss! →</a>
+            </div>
+
+            <div class="room-container">
+
+                <!-- Standardrum -->
+                <article>
+                    <h3>Standardrum</h3>
+
+                    <div class="room-preview">
+                        <img src="images/1.webp"
+                             alt="Standardrum med dubbelsäng">
+                    </div>
+
+                    <div class="room-rating-row">
+                        <div class="rating" role="group"
+                             aria-label="Betygsätt Standardrum">
+
+                            <button type="button" class="selected" aria-label="1 stjärna">★</button>
+                            <button type="button" class="selected" aria-label="2 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="3 stjärnor">★</button>
+                            <button type="button" aria-label="4 stjärnor">★</button>
+                            <button type="button" aria-label="5 stjärnor">★</button>
+
+                        </div>
+
+                        <div class="rating-text">
+                            <p class="customer-rating">Exempel på kundbetyg: 3/5 ★</p>
+                            <p class="rating-instruction">Sätt ditt eget betyg!</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Deluxerum -->
+                <article>
+                    <h3>Deluxerum</h3>
+
+                    <div class="room-preview">
+                        <img src="images/2.webp"
+                             alt="Rymligt hotellrum med två sängar, soffor och japansk inredning">
+                    </div>
+
+                    <div class="room-rating-row">
+                        <div class="rating" role="group"
+                             aria-label="Betygsätt Deluxerum">
+
+                            <button type="button" class="selected" aria-label="1 stjärna">★</button>
+                            <button type="button" class="selected" aria-label="2 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="3 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="4 stjärnor">★</button>
+                            <button type="button" aria-label="5 stjärnor">★</button>
+
+                        </div>
+
+                        <div class="rating-text">
+                            <p class="customer-rating">Exempel på kundbetyg: 4/5 ★</p>
+                            <p class="rating-instruction">Sätt ditt eget betyg!</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Svit -->
+                <article>
+                    <h3>Svit</h3>
+
+                    <div class="room-preview">
+                        <img src="images/3.webp"
+                             alt="Traditionell japansk hotellsvit med tatamimattor">
+                    </div>
+
+                    <div class="room-rating-row">
+                        <div class="rating" role="group"
+                             aria-label="Betygsätt Svit">
+
+                            <button type="button" class="selected" aria-label="1 stjärna">★</button>
+                            <button type="button" class="selected" aria-label="2 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="3 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="4 stjärnor">★</button>
+                            <button type="button" class="selected" aria-label="5 stjärnor">★</button>
+
+                        </div>
+
+                        <div class="rating-text">
+                            <p class="customer-rating">Exempel på kundbetyg: 5/5 ★</p>
+                            <p class="rating-instruction">Sätt ditt eget betyg!</p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>SAKURA HOTELL</p>
+            <p>34 Nanzenji Fukuchi-cho, Sakyo-ku, Kyoto 606-8435, Japan</p>
+            <p>Telefon: +81 75-123-4542 (fiktivt)</p>
+            <p>Sakura Hotell är ett fiktivt skolprojekt. Adressen används som referensplats.</p>
+        </div>
+
+        <a href="kontakta.html">Kontakta oss!</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

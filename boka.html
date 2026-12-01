@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Upptäck bokningsalternativ och hotellrum på Sakura Hotell i Kyoto.">
+    <title>Sakura Hotel | Boka rum</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded&amp;family=Material+Symbols+Sharp&amp;display=swap" rel="stylesheet">
+</head>
+
+<body class="bokningssida">
+
+    <header>
+        <p>SAKURA HOTELL</p>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Öppna menyn"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <a href="index.html">Startsida</a>
+            <a href="boka.html">Boka</a>
+            <a href="kontakta.html">Kontakt</a>
+            <a href="sevardigheter.html">Sevärdigheter</a>
+            <a href="hitta.html">Hitta</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="booking">
+            <h1>Boka rum</h1>
+
+            <div class="booking-container">
+
+                <form>
+                    <div>
+                        <label for="checkin">Incheckning</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+
+                    <div>
+                        <label for="checkout">Utcheckning</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+
+                    <div>
+                        <label for="guests">Antal gäster</label>
+
+                        <select id="guests" name="guests" required>
+                            <option value="" disabled selected>Välj antal gäster</option>
+                            <option value="1">1 gäst</option>
+                            <option value="2">2 gäster</option>
+                            <option value="3">3 gäster</option>
+                            <option value="4">4 gäster</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="roomtype">Välj rumstyp</label>
+
+                        <select id="roomtype" name="roomtype" required>
+                            <option value="" disabled selected>Välj rumstyp</option>
+                            <option value="standard">Standardrum</option>
+                            <option value="deluxe">Deluxerum</option>
+                            <option value="suite">Svit</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="search-button">
+                        Sök Tillgänglighet
+                    </button>
+                </form>
+
+                <div class="booking-image">
+                    <img src="images/4.webp"
+                         alt="Traditionell japansk byggnad med trädgård">
+                </div>
+
+            </div>
+        </section>
+
+        <section class="facilities">
+            <h2>Hotellets bekvämligheter</h2>
+
+            <div class="facilities-container">
+
+                <article>
+                    <h3>Bekväma rum</h3>
+                    <span class="material-symbols-rounded" aria-hidden="true">
+                        king_bed
+                    </span>
+                </article>
+
+                <article>
+                    <h3>Spa &amp; relax</h3>
+                    <span class="material-symbols-rounded" aria-hidden="true">
+                        bath_outdoor
+                    </span>
+                </article>
+
+                <article>
+                    <h3>Gratis WiFi</h3>
+                    <span class="material-symbols-sharp" aria-hidden="true">
+                        android_wifi_4_bar
+                    </span>
+                </article>
+
+                <article>
+                    <h3>Restaurang</h3>
+                    <span class="material-symbols-rounded" aria-hidden="true">
+                        chef_hat
+                    </span>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p>SAKURA HOTELL</p>
+            <p>34 Nanzenji Fukuchi-cho, Sakyo-ku, Kyoto 606-8435, Japan</p>
+            <p>Telefon: +81 75-123-4542 (fiktivt)</p>
+            <p>Sakura Hotell är ett fiktivt skolprojekt. Adressen används som referensplats.</p>
+        </div>
+
+        <a href="kontakta.html">Kontakta oss!</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
